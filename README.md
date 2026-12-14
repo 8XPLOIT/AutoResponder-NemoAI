@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="ic_launcher_512.png" alt="NemoAI Logo" width="128" height="128" />
+  <img src="[ic_launcher_512.png](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjYmhKfpRO3cfympFFtSAuIAWT8QyPfTGB5CnNuVGtv3iZXgoiITMF8iO3UULn1XaJonvrePKAAIN95XifE6B2ikNiZMByZAwi4dO5PFfJf0qH0LBWzDM5wPC8ntTVDoQeZk9ABRz7usP8gs6e2MC91hkF4bNcRQ98XjrLCCMQrwx1LNWx38lMULpQI-LI/s1600/logo-bot-gemini.png)" alt="NemoAI Logo" width="128" height="128" />
 
   <h1>NemoAI v1.9.0 Final Release</h1>
   <p><strong>Aplikasi Auto-Responder WhatsApp &amp; Asisten Google Gemini AI Native Android Berbasis NotificationListenerService &amp; RemoteInput</strong></p>
